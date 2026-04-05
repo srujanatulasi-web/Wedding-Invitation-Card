@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body {
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* Animated gradient */
+    background: linear-gradient(270deg, #ff9a9e, #fad0c4, #a18cd1);
+    background-size: 600% 600%;
+    animation: gradientMove 8s ease infinite;
+}
+
+/* Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Glass Card */
+.card {
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+    color: white;
+}
+
+/* Image */
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* Title */
+.title {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* Names */
+.names {
+    font-size: 24px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Details */
+.details {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* Button */
+.btn {
+    background-color: white;
+    color: #bb377d;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #f1f1f1;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- Image -->
+    <img src="https://media.gettyimages.com/id/2168707868/photo/indian-couple-holding-hand-close-up-in-wedding-ceremony.jpg?s=612x612&w=gi&k=20&c=LNRbkt4xsUqh_PP8n9_ZfG-iuyB_awf3ZjuhiGATzi8=" alt="Wedding">
+
+    <h1 class="title">Wedding Invitation</h1>
+
+    <div class="names">
+        Rahul ❤️ Priya
+    </div>
+
+    <p class="details">📅 Date: 24th March 2026</p>
+    <p class="details">⏰ Time: 9:30 AM onwards</p>
+    <p class="details">📍 Venue: Hyderabad Palace</p>
+
+    <p class="details">We warmly invite you to celebrate with us 💖</p>
+
+    <p class="details"> 🩷Reception: 26th March 2026</p>
+    <p class="details"> 📍Venue: Grand Convention Hall </p>
+    <P class="details"> ⏰Time: 7.00 PM onwards</P>
+</div>
+
+</body>
+</html>
+            
